@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yanyikexue-research",
+  "version": "0.1.0",
+  "description": "在 Agent 中查找 PubMed 论文、读取摘要摘录，并打开研医科学的专科、基金和指南入口。",
+  "homepage": "https://yanyikexue.com/",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "研医科学",
+        "shortDescription": "查医学文献与科研入口",
+        "longDescription": "查询 PubMed 的公开题录和摘要摘录，返回可核查的原文链接；同时提供研医科学的专科、基金与指南入口。首版不读取账号或会员信息，不写入网站。",
+        "developerName": "研医科学",
+        "websiteURL": "https://yanyikexue.com/",
+        "defaultPrompt": [
+          "查找老年人运动干预的随机研究，并附 PubMed 原文链接。",
+          "用研医科学找到基金与指南入口。"
+        ]
+      }
+    }
+  }
+}
