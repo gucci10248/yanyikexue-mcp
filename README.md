@@ -17,6 +17,12 @@ python -m pip install 'mcp==2.4.1'
 python eval_sdk_v2.py
 ```
 
+## 第一次使用：复制给 Agent 的示例
+
+> 请用研医科学查找老年人运动的随机对照试验。先用英文检索词 exercise older adults randomized controlled trial，再用第一条结果的同一个 PMID 取回摘要摘录；用中文列出题名、PMID、PubMed 原文链接和证据范围。没有结果就说明，不要编造引文。
+
+MCP 的检索词会直接传给 PubMed；客户端可以自行用英文构造检索词，此服务器不提供中文改写工具。
+
 ## DeepSeek 示例
 
 使用 Python 3.12+。通过本地安全方式设置 `DEEPSEEK_API_KEY`，不要把密钥写到仓库、命令历史或消息中。调用可能消耗 DeepSeek API 额度。
